@@ -2,7 +2,7 @@
 
 Moritz Borkowski · 2026
 
-The original standalone edition. The current work is [MINUTES SECONDS](https://github.com/newsofchaos/minutes), a diptych with a shared clock.
+The original standalone edition. The current work is [MINUTES SECONDS](https://github.com/newsofchaos/minutes-seconds), a diptych with a shared clock.
 
 Sixty circles. One minute.
 
